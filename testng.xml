@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Multi Website Suite">
+
+    <listeners>
+        <listener class-name="com.qa.listeners.TestListener"/>
+    </listeners>
+    <test name="All Tests">
+        <classes>
+            <class name="com.qa.tests.LoginTest"/>
+            <class name="com.qa.tests.GoogleTest"/>
+            <class name="com.qa.tests.AmazonTest"/>
+        </classes>
+    </test>
+
+</suite>

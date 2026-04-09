@@ -1,0 +1,8 @@
+com\qa\pages\LoginPage.class
+com\qa\pages\AmazonPage.class
+com\qa\utils\WaitUtils.class
+com\qa\pages\GooglePage.class
+com\qa\utils\ConfigReader.class
+com\qa\utils\ExtentManager.class
+com\qa\utils\ScreenshotUtil.class
+com\qa\utils\DriverFactory.class

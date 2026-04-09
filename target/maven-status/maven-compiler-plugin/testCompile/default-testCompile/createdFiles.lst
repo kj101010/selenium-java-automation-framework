@@ -1,0 +1,5 @@
+com\qa\base\BaseTest.class
+com\qa\listeners\TestListener.class
+com\qa\tests\LoginTest.class
+com\qa\tests\GoogleTest.class
+com\qa\tests\AmazonTest.class
